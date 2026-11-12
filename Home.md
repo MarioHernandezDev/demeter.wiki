@@ -36,11 +36,11 @@ La wiki explica **cómo trabaja el equipo**. Todo lo que explica **cómo funcion
 
 | Qué buscas | Dónde está |
 | --- | --- |
-| Instalar y ejecutar la app, ejemplos de la API | [`[README.md](https://claude.ai/blob/main/README.md)`](../blob/main/README.md) |
-| Arquitectura y decisiones técnicas | [`[docs/arquitectura.md](https://claude.ai/blob/main/docs/arquitectura.md)`](../blob/main/docs/arquitectura.md) |
-| Contratos: base de datos, JSON de la API, estado de Reflex | [`[docs/contratos.md](https://claude.ai/blob/main/docs/contratos.md)`](../blob/main/docs/contratos.md) |
-| Registro semanal del trabajo | [`[docs/bitacora.md](https://claude.ai/blob/main/docs/bitacora.md)`](../blob/main/docs/bitacora.md) |
-| Cambios por versión | [`[CHANGELOG.md](https://claude.ai/blob/main/CHANGELOG.md)`](../blob/main/CHANGELOG.md) |
+| Instalar y ejecutar la app, ejemplos de la API | [[README](https://github.com/MarioHernandezDev/demeter/blob/main/README.md)](https://github.com/MarioHernandezDev/demeter/blob/main/README.md) |
+| [Arquitectura](https://github.com/MarioHernandezDev/demeter/blob/main/docs/arquitectura.md) y decisiones técnicas | [Arquitectura](https://github.com/MarioHernandezDev/demeter/blob/main/docs/arquitectura.md) |
+| [Contratos](https://github.com/MarioHernandezDev/demeter/blob/main/docs/contratos.md): base de datos, JSON de la API, estado de Reflex | [Contratos](https://github.com/MarioHernandezDev/demeter/blob/main/docs/contratos.md) |
+| Registro semanal del trabajo | [[Bitácora](https://github.com/MarioHernandezDev/demeter/blob/main/docs/bitacora.md)](https://github.com/MarioHernandezDev/demeter/blob/main/docs/bitacora.md) |
+| Cambios por versión | [[Changelog](https://github.com/MarioHernandezDev/demeter/blob/main/CHANGELOG.md)](https://github.com/MarioHernandezDev/demeter/blob/main/CHANGELOG.md) |
 | Tareas y estado | Pestaña **Projects** e **Issues** |
 
 ## Páginas de la wiki
