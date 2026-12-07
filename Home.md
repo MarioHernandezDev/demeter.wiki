@@ -1,6 +1,6 @@
 # Demeter
 
-**Demeter** es el gemelo digital de una finca de aguacates: una web app responsiva para que un agricultor o técnico vea en tiempo real sus sensores (temperatura, humedad del suelo y ambiente, luminosidad y nivel del depósito), reciba alertas, sepa cuándo y cuánto regar y recorra su finca en 3D con el relieve real del terreno. Guarda el histórico, predice a 24 horas y calcula el agua y la economía de la finca.
+**Demeter** es el gemelo digital de tu finca (hasta 101 cultivos distintos; la finca de ejemplo de la demo es de aguacate): una web app responsiva para que un agricultor o técnico vea en tiempo real sus sensores (temperatura, humedad del suelo y ambiente, luminosidad y nivel del depósito), reciba alertas, sepa cuándo y cuánto regar y recorra su finca en 3D con el relieve real del terreno. Guarda el histórico, predice a 24 horas y calcula el agua y la economía de la finca.
 
 Proyecto del equipo **Who is Json** para el **II Reto Agrotech Startup 2026** (Asociación Granada +).
 
